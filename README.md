@@ -4,33 +4,36 @@ Final-year BSc Information Technology student at North-West University with an i
 
 ## What I'm Currently Working On
 
-- Full-stack web applications using ASP.NET Core and React
-- Backend APIs and database design
-- Learning software architecture and scalable system design
+- Building full-stack web applications with ASP.NET Core
+- Learning software architecture and scalable backend development
 - Exploring cloud technologies and modern development practices
 
-## Tools I Use
+## Technologies & Tools
 
-**Languages**
+### Programming
 - C#
 - Java
 - Python
 - SQL
+- JavaScript
 
-**Frameworks & Tools**
+### Development
 - ASP.NET Core
-- React
-- Next.js
-- Tailwind CSS
-- PostgreSQL
-- Kubernetes(Learning)
 - Git
-- Docker (Learning)
+- REST APIs
+- Database Design
+- Systems Analysis
+
+### Creative
+- Photography
+- Videography
+- Adobe Premiere Pro
+- Final Cut Pro
+- Content Strategy
 
 ## About My Work
 
-Most of my projects are private because they contain client work, university coursework, or products currently in development. This profile showcases my learning journey while I continue building production-ready software.
+Most of my projects are private because they contain client work, university coursework, or products currently in development. This profile highlights my ongoing learning and professional growth as I continue building production-ready software.
 
 ## Reach Me
-
 - LinkedIn:https://www.linkedin.com/in/lethabo-chokoe-228723256/
