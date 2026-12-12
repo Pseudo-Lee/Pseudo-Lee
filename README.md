@@ -1,6 +1,6 @@
 # Hi, I'm Lethabo 👋
 
-Final-year BSc Information Technology student at North-West University with an interest in software engineering, system architecture, and building practical software that solves real-world problems.
+ BSc Information Technology Graduate at North-West University with an interest in software engineering, system architecture, and building practical software that solves real-world problems.
 
 ## What I'm Currently Working On
 
@@ -15,7 +15,6 @@ Final-year BSc Information Technology student at North-West University with an i
 - Java
 - Python
 - SQL
-- JavaScript
 
 ### Development
 - ASP.NET Core
